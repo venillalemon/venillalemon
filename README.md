@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 Here are some ideas to get you started:
 
@@ -13,9 +11,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am Fangke Li, a junior at ACM Honor Class, SJTU.
+I am Fangke Li, a senior at ACM Honor Class, SJTU.
 
-- 🔭 I’m currently working on lattice problems and reductions
 - 📫 How to reach me: lifangke@sjtu.edu.cn
 - 🔭 Personal Website: [Mike Li's Homepage](https://venillalemon.github.io/)
 
